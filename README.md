@@ -67,7 +67,7 @@ marketplace_etl/
 
 ### 1. Клонирование репозитория и установка зависимостей
 ```bash
-git clone https://github.com<ваш_логин>/<ваш_репозиторий>.git /opt/marketplace_etl
+git clone https://github.com/YanaZamyatina/marketplace-sales-etl.git /opt/marketplace_etl
 cd /opt/marketplace_etl
 python3 -m venv venv
 source venv/bin/activate
