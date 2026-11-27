@@ -22,8 +22,6 @@ BATCH_SIZE = config.getint("ETL", "BATCH_SIZE")
 BACKFILL_DAYS = config.getint("ETL", "BACKFILL_DAYS", fallback=30)
 
 EMAIL_ENABLED = config.getboolean("EMAIL", "ENABLED", fallback=False)
-SMTP_SERVER = config.get("EMAIL", "SMTP_SERVER", fallback="smtp.mail.ru")
-SMTP_PORT = config.getint("EMAIL", "SMTP_PORT", fallback=465)
 
 # Настройки БД из .env
 DB_CONFIG = {
@@ -34,6 +32,8 @@ DB_CONFIG = {
     "password": os.getenv("DB_PASSWORD"),
 }
 
+SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.mail.ru")
+SMTP_PORT = int(os.getenv("SMTP_PORT", 465))
 SMTP_USER = os.getenv("SMTP_USER")
 SMTP_PASSWORD = os.getenv("SMTP_PASSWORD")
 EMAIL_TO = os.getenv("EMAIL_TO")

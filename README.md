@@ -89,6 +89,8 @@ DB_NAME=marketplace_db
 DB_USER=your_db_user
 DB_PASSWORD=your_db_password
 
+SMTP_SERVER=smtp.example.com
+SMTP_PORT=465
 SMTP_USER=your_email@example.com
 SMTP_PASSWORD=your_password_here
 EMAIL_TO=recipient_email@example.com
