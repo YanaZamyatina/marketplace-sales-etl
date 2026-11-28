@@ -30,6 +30,7 @@ class PostgresLoader:
         );
 
         CREATE INDEX IF NOT EXISTS idx_sales_purchase_date ON sales(purchase_date);
+        CREATE INDEX IF NOT EXISTS idx_sales_client_date ON sales(client_id, purchase_date);
 
         COMMENT ON COLUMN sales.purchase_date IS 'Дата покупки (YYYY-MM-DD)';
         COMMENT ON COLUMN sales.purchase_datetime IS 'Полные дата и время покупки (YYYY-MM-DD HH:MM:SS)';
