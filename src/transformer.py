@@ -55,6 +55,8 @@ def transform_sales_data(raw_records: list[dict]) -> list[tuple]:
         except (KeyError, ValueError, TypeError) as e:
             log.error(f"Ошибка преобразования записи {row}: {e}")
             continue
+    
+    transformed.sort(key=lambda x: (x[3], x[0], x[4]))
 
     log.info(
         f"Успешно преобразовано {len(transformed)} из {len(raw_records)} записей "
